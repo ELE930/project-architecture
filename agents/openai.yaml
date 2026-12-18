@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目架构"
+  short_description: "搭建项目主控塔与专家分工，复用会话，按组织层级排列并检查交接证据"
+  default_prompt: "使用 $project-architecture，根据当前项目的目标和现有对话规划主控塔、专家与助手，先给出归属和变更预览。"
