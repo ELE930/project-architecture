@@ -1,0 +1,5 @@
+# Local output from the demo
+/examples/stand/.codex/
+/examples/stand/项目架构/组织与对话.md
+__pycache__/
+*.py[cod]
