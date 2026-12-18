@@ -1,0 +1,63 @@
+{
+  "project": "折叠支架",
+  "project_id": "folding-stand-demo",
+  "version": "1.1.0",
+  "nodes": [
+    {
+      "index": "00",
+      "kind": "tower",
+      "name": "项目主控塔",
+      "decision": "确认支架版本和通过条件，处理相互矛盾的意见",
+      "deliver": "待核问题、对应责任人和下一步验证"
+    },
+    {
+      "index": "01",
+      "kind": "expert",
+      "key": "design",
+      "name": "结构专家",
+      "decision": "判断折叠过程中转轴与底座是否干涉",
+      "deliver": "最小间隙和适用的图纸版本",
+      "terms": [
+        "干涉",
+        "间隙"
+      ],
+      "challenge": "零件尺寸合格但装配后仍卡住的情形"
+    },
+    {
+      "index": "01.01",
+      "kind": "assistant",
+      "key": "drawings",
+      "name": "图纸助手",
+      "decision": "查出指定图纸的有效版次",
+      "deliver": "图号、修订记录及对应位置",
+      "terms": [
+        "图纸版次",
+        "修订记录"
+      ]
+    },
+    {
+      "index": "02",
+      "kind": "expert",
+      "key": "testing",
+      "name": "试验专家",
+      "decision": "判断开合异常能否在相同载荷下复现",
+      "deliver": "试验条件、复测记录和未复现的样品",
+      "terms": [
+        "复测",
+        "开合力"
+      ],
+      "challenge": "夹具变化导致读数变化的情形"
+    },
+    {
+      "index": "02.01",
+      "kind": "assistant",
+      "key": "records",
+      "name": "记录助手",
+      "decision": "定位指定样品的原始记录",
+      "deliver": "样品编号和原始记录位置",
+      "terms": [
+        "原始记录"
+      ]
+    }
+  ]
+}
